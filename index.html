@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>El Brasal | Chicken &amp; Grill – Pollos a la brasa y parrillas</title>
+  <meta name="description" content="El Brasal Chicken & Grill: pollos a la brasa, parrillas, broasters, platos criollos y más. Haz tu pedido por WhatsApp.">
+  <meta name="theme-color" content="#b01a17">
+  <link rel="icon" type="image/jpeg" href="imagenes/logo.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+  
+  <header class="header" id="header">
+    <div class="contenedor header-in">
+      <a href="#inicio" class="marca" aria-label="El Brasal - Inicio">
+        <img src="imagenes/logo.jpg" alt="Logo de El Brasal Chicken & Grill">
+        <span>EL BRASAL <small>Chicken &amp; Grill</small></span>
+      </a>
+
+      <button class="btn-menu" id="btnMenu" aria-label="Abrir menú" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav" id="nav">
+        <a href="#inicio">Inicio</a>
+        <a href="#promociones">Promociones</a>
+        <a href="#carta">Nuestra carta</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#pedido">Pedidos</a>
+        <a href="#contacto">Contacto</a>
+        <a href="#contacto" data-red="whatsapp" class="btn btn-wsp" target="_blank" rel="noopener">WhatsApp</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    
+    <section class="carrusel" id="inicio" aria-label="Destacados">
+      <div class="carrusel-pista" id="pista">
+
+        <article class="slide">
+          <div class="slide-texto">
+            <span class="etiqueta">Nuestro clásico</span>
+            <h1>Pollo a la brasa con el sabor de siempre</h1>
+            <p>Pollo dorado, papas fritas, ensalada y cremas. Desde S/ 20.90 el 1/4 de pollo.</p>
+            <a href="#carta" class="btn btn-primario">Ver la carta</a>
+          </div>
+          <img src="imagenes/pollo-brasa.jpg" alt="Pollo a la brasa con papas fritas y cremas">
+        </article>
+
+        <article class="slide">
+          <div class="slide-texto">
+            <span class="etiqueta">Para compartir</span>
+            <h2>Parrillas para disfrutar en familia</h2>
+            <p>Parrilla para dos a S/ 68.90 y Parrilla Brasal a S/ 102.90, con carnes, anticuchos y chorizos.</p>
+            <a href="#promociones" class="btn btn-primario">Ver combos</a>
+          </div>
+          <img src="imagenes/parrilla.jpg" alt="Parrilla con pollo, churrasco y chorizos">
+        </article>
+
+        <article class="slide">
+          <div class="slide-texto">
+            <span class="etiqueta">Crocante</span>
+            <h2>Broasters crujientes con papas y ensalada</h2>
+            <p>Pecho, pierna, ala o encuentro. También en versión Chaufa Broaster.</p>
+            <a href="#carta" class="btn btn-primario">Pídelo ahora</a>
+          </div>
+          <img src="imagenes/broaster.jpg" alt="Broaster crujiente con papas fritas y ensalada">
+        </article>
+
+        <article class="slide">
+          <div class="slide-texto">
+            <span class="etiqueta">Sabor peruano</span>
+            <h2>Criollos &amp; Fusión: lomo saltado, tallarín y chaufa</h2>
+            <p>Platos preparados al momento con el sazón de nuestra cocina.</p>
+            <a href="#carta" class="btn btn-primario">Explorar platos</a>
+          </div>
+          <img src="imagenes/criollos.jpg" alt="Arroz chaufa con carne">
+        </article>
+
+        <article class="slide">
+          <div class="slide-texto">
+            <span class="etiqueta">Para acompañar</span>
+            <h2>Bebidas frescas: maracumango, chicha y limonada</h2>
+            <p>En vaso, jarra de medio litro, de un litro o frozen.</p>
+            <a href="#carta" class="btn btn-primario">Ver bebidas</a>
+          </div>
+          <img src="imagenes/bebidas.jpg" alt="Jarras de bebidas y refrescos naturales">
+        </article>
+
+      </div>
+
+      <button class="flecha izq" id="btnPrev" aria-label="Diapositiva anterior">&#10094;</button>
+      <button class="flecha der" id="btnNext" aria-label="Diapositiva siguiente">&#10095;</button>
+      <div class="puntos" id="puntos" role="tablist" aria-label="Seleccionar diapositiva"></div>
+    </section>
+
+    /*promociones*/
+    <section class="seccion" id="promociones">
+      <div class="contenedor">
+        <div class="titulo-seccion reveal">
+          <span class="etiqueta etiqueta-rojo">Promociones</span>
+          <h2>Combos destacados</h2>
+          <p>Nuestras opciones más pedidas, listas para disfrutar.</p>
+        </div>
+
+        <div class="grid-promos">
+          <article class="promo reveal">
+            <img src="imagenes/pollo-brasa.jpg" alt="Pollo a la brasa" loading="lazy">
+            <div class="promo-cuerpo">
+              <h3>Pollo &amp; Papas</h3>
+              <p>1 pollo + papas fritas + cremas.</p>
+              <div class="promo-pie"><span class="precio">S/ 58.90</span><a href="#pedido" class="btn btn-mini" data-plato="Pollo & Papas">Pedir</a></div>
+            </div>
+          </article>
+
+          <article class="promo reveal">
+            <img src="imagenes/parrilla.jpg" alt="Parrilla para dos" loading="lazy">
+            <div class="promo-cuerpo">
+              <h3>Parrilla para dos</h3>
+              <p>1/4 pollo, mollejita, anticuchos, hot dog, chorizo, papas y ensalada.</p>
+              <div class="promo-pie"><span class="precio">S/ 68.90</span><a href="#pedido" class="btn btn-mini" data-plato="Parrilla para dos">Pedir</a></div>
+            </div>
+          </article>
+
+          <article class="promo reveal">
+            <img src="imagenes/parrilleros.jpg" alt="Anticucho y parrilleros" loading="lazy">
+            <div class="promo-cuerpo">
+              <h3>1/4 Parrillero</h3>
+              <p>1/4 pollo, anticucho, chorizo, papas fritas, ensalada mixta y cremas.</p>
+              <div class="promo-pie"><span class="precio">S/ 29.90</span><a href="#pedido" class="btn btn-mini" data-plato="1/4 Parrillero">Pedir</a></div>
+            </div>
+          </article>
+
+          <article class="promo reveal">
+            <img src="imagenes/criollos.jpg" alt="Chaufabrasa" loading="lazy">
+            <div class="promo-cuerpo">
+              <h3>Chaufabrasa</h3>
+              <p>1/4 pollo + arroz chaufa + papas fritas + ensalada mixta + cremas.</p>
+              <div class="promo-pie"><span class="precio">S/ 25.90</span><a href="#pedido" class="btn btn-mini" data-plato="Chaufabrasa">Pedir</a></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+   /*carta*/
+    <section class="seccion seccion-crema" id="carta">
+      <div class="contenedor">
+        <div class="titulo-seccion reveal">
+          <span class="etiqueta etiqueta-rojo">Nuestra carta</span>
+          <h2>Elige tu plato</h2>
+          <p>Precios en soles (S/). Selecciona una categoría.</p>
+        </div>
+
+        <!-- Pestañas: las genera script.js -->
+        <div class="pestanas" id="pestanas" role="tablist" aria-label="Categorías de la carta"></div>
+
+        <!-- Panel con foto + lista de platos: lo rellena script.js -->
+        <div class="panel-carta" id="panelCarta" role="tabpanel" aria-live="polite"></div>
+      </div>
+    </section>
+
+  /*nosotros*/
+    <section class="seccion" id="nosotros">
+      <div class="contenedor nosotros">
+        <div class="nosotros-img reveal">
+          <img src="imagenes/logo.jpg" alt="El Brasal Chicken & Grill" loading="lazy">
+        </div>
+        <div class="nosotros-texto reveal">
+          <span class="etiqueta etiqueta-rojo">Nosotros</span>
+          <h2>Pasión por la brasa</h2>
+          <p>En <strong>El Brasal Chicken &amp; Grill</strong> preparamos pollos a la brasa, parrillas, broasters y platos criollos con insumos frescos y el sazón que nos distingue.</p>
+          <ul class="ventajas">
+            <li>Pollo jugoso y dorado a la brasa</li>
+            <li>Parrillas para compartir en familia</li>
+            <li>Platos criollos y fusión</li>
+            <li>Pedidos rápidos por WhatsApp</li>
+          </ul>
+          <div class="contadores">
+            <div><strong data-meta="11">0</strong><span>Categorías en la carta</span></div>
+            <div><strong data-meta="60">0</strong><span>Platos y opciones</span></div>
+            <div><strong data-meta="100">0</strong><span>% sabor a brasa</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section class="seccion seccion-rojo" id="pedido">
+      <div class="contenedor pedido">
+        <div class="pedido-texto reveal">
+          <h2>Haz tu pedido por WhatsApp</h2>
+          <p>Elige tu plato, indica la cantidad y se abrirá WhatsApp con tu pedido listo para enviar.</p>
+        </div>
+        <form class="formulario reveal" id="formPedido" novalidate>
+          <label for="nombre">Tu nombre</label>
+          <input type="text" id="nombre" placeholder="Ej. Carlos" required>
+
+          <label for="plato">Plato</label>
+          <select id="plato" required></select>
+
+          <label for="cantidad">Cantidad</label>
+          <input type="number" id="cantidad" min="1" max="20" value="1" required>
+
+          <p class="total" id="total" aria-live="polite"></p>
+          <p class="error" id="error" role="alert"></p>
+
+          <button type="submit" class="btn btn-wsp btn-grande">Enviar pedido por WhatsApp</button>
+        </form>
+      </div>
+    </section>
+
+   
+    <section class="seccion" id="contacto">
+      <div class="contenedor">
+        <div class="titulo-seccion reveal">
+          <span class="etiqueta etiqueta-rojo">Contacto</span>
+          <h2>Estamos para atenderte</h2>
+        </div>
+        <div class="grid-contacto">
+          <div class="tarjeta reveal">
+            <h3>WhatsApp</h3>
+            <p><a href="#contacto" data-red="whatsapp" target="_blank" rel="noopener">901 809 843</a></p>
+          </div>
+          <div class="tarjeta reveal">
+            <h3>Redes sociales</h3>
+            <p><a href="#contacto" data-red="instagram" target="_blank" rel="noopener">Instagram @elbrasalperu</a></p>
+            <p><a href="#contacto" data-red="tiktok" target="_blank" rel="noopener">TikTok @el.brasal</a></p>
+          </div>
+          <div class="tarjeta reveal">
+            <h3>Horario y ubicación</h3>
+          
+            <p>Atendemos desde las 12pm hasta 1 am<br>Te esperamos!
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  
+  <footer class="footer">
+    <div class="contenedor footer-in">
+      <img src="imagenes/logo.jpg" alt="Logo El Brasal" class="footer-logo">
+      <p>&copy; <span id="anio"></span> El Brasal Chicken &amp; Grill. Todos los derechos reservados.</p>
+      <div class="footer-redes">
+        <a href="#contacto" data-red="instagram" target="_blank" rel="noopener">Instagram</a>
+        <a href="#contacto" data-red="tiktok" target="_blank" rel="noopener">TikTok</a>
+        <a href="#contacto" data-red="whatsapp" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </footer>
+
+
+  <div class="flotantes">
+    <a href="#contacto" data-red="tiktok" class="flotante flotante-tt" target="_blank" rel="noopener" aria-label="Síguenos en TikTok">TikTok</a>
+    <a href="#contacto" data-red="instagram" class="flotante flotante-ig" target="_blank" rel="noopener" aria-label="Síguenos en Instagram">Instagram</a>
+    <a href="#contacto" data-red="whatsapp" class="flotante flotante-wsp" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">WhatsApp</a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
