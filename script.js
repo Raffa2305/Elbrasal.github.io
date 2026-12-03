@@ -1,3 +1,8 @@
+/* =========================================================
+   EL BRASAL – JavaScript
+   Todo el código se ejecuta cuando el HTML ya está cargado,
+   porque el <script> está al final del <body>.
+   ========================================================= */
 
 'use strict';
 
@@ -5,7 +10,9 @@ const TELEFONO_WSP = '51901809843'; // 51 = código de Perú
 const URL_INSTAGRAM = 'https://www.instagram.com/elbrasalperu';
 const URL_TIKTOK = 'https://www.tiktok.com/@el.brasal';
 
-
+/* Todos los enlaces de contacto en un solo lugar.
+   Cada <a data-red="..."> del HTML toma su dirección de aquí.
+   Si cambias una red o tu número, solo lo modificas en estas líneas. */
 const REDES = {
   whatsapp: `https://wa.me/${TELEFONO_WSP}`,
   instagram: URL_INSTAGRAM,
@@ -16,7 +23,12 @@ document.querySelectorAll('[data-red]').forEach((enlace) => {
   enlace.href = REDES[enlace.dataset.red];
 });
 
-
+/* ---------------------------------------------------------
+   1. DATOS DE LA CARTA
+   Un arreglo de objetos: cada categoría tiene su foto,
+   una nota opcional y su lista de platos.
+   Para cambiar un precio o agregar un plato solo editas aquí.
+   --------------------------------------------------------- */
 const carta = [
   {
     id: 'pollos', nombre: 'Nuestros pollos', foto: 'imagenes/pollo-brasa.jpg',

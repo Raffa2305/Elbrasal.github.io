@@ -1,4 +1,8 @@
+/* =========================================================
+   EL BRASAL – Hoja de estilos
+   ========================================================= */
 
+/* ---------- 1. Variables (colores y medidas reutilizables) ---------- */
 :root {
   --rojo: #b01a17;
   --rojo-oscuro: #7a0f0f;
@@ -12,6 +16,7 @@
   --alto-header: 72px;
 }
 
+/* ---------- 2. Reset básico ---------- */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 html { scroll-behavior: smooth; scroll-padding-top: var(--alto-header); }
@@ -29,7 +34,7 @@ ul { list-style: none; }
 
 h1, h2, h3 { font-family: 'Oswald', Impact, sans-serif; letter-spacing: .5px; line-height: 1.15; }
 
-
+/* ---------- 3. Utilidades ---------- */
 .contenedor { width: min(1150px, 92%); margin-inline: auto; }
 
 .seccion { padding: 80px 0; }
@@ -53,7 +58,7 @@ h1, h2, h3 { font-family: 'Oswald', Impact, sans-serif; letter-spacing: .5px; li
 }
 .etiqueta-rojo { background: var(--rojo); color: var(--blanco); }
 
-
+/* ---------- 4. Botones ---------- */
 .btn {
   display: inline-block;
   font-weight: 600;
@@ -70,7 +75,7 @@ h1, h2, h3 { font-family: 'Oswald', Impact, sans-serif; letter-spacing: .5px; li
 .btn-mini { background: var(--rojo); color: var(--blanco); padding: 8px 20px; font-size: .9rem; }
 .btn-grande { width: 100%; padding: 15px; font-size: 1rem; margin-top: 8px; }
 
-
+/* ---------- 5. Cabecera ---------- */
 .header {
   position: fixed;
   inset: 0 0 auto 0;          /* top:0; left:0; right:0 */
@@ -97,14 +102,14 @@ h1, h2, h3 { font-family: 'Oswald', Impact, sans-serif; letter-spacing: .5px; li
 .nav a:not(.btn):hover::after { width: 100%; }
 .nav .btn { padding: 9px 20px; }
 
-
+/* Botón hamburguesa (solo móvil) */
 .btn-menu { display: none; background: none; border: 0; cursor: pointer; width: 40px; height: 40px; }
 .btn-menu span { display: block; height: 3px; background: var(--blanco); margin: 6px 7px; border-radius: 3px; transition: .3s; }
 .btn-menu.abierto span:nth-child(1) { transform: translateY(9px) rotate(45deg); }
 .btn-menu.abierto span:nth-child(2) { opacity: 0; }
 .btn-menu.abierto span:nth-child(3) { transform: translateY(-9px) rotate(-45deg); }
 
-
+/* ---------- 6. Carrusel ---------- */
 .carrusel {
   position: relative;
   margin-top: var(--alto-header);
@@ -157,7 +162,7 @@ h1, h2, h3 { font-family: 'Oswald', Impact, sans-serif; letter-spacing: .5px; li
 .punto { width: 12px; height: 12px; border-radius: 50%; border: 0; background: rgba(255, 255, 255, .5); cursor: pointer; transition: .3s; }
 .punto.activo { background: var(--dorado); transform: scale(1.35); }
 
-
+/* ---------- 7. Promociones ---------- */
 .grid-promos { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 26px; }
 
 .promo {
@@ -176,7 +181,7 @@ h1, h2, h3 { font-family: 'Oswald', Impact, sans-serif; letter-spacing: .5px; li
 .promo-pie { display: flex; align-items: center; justify-content: space-between; margin-top: 16px; }
 .precio { font-family: 'Oswald', sans-serif; font-size: 1.5rem; font-weight: 700; color: var(--texto); }
 
-
+/* ---------- 8. Carta (pestañas y panel) ---------- */
 .pestanas { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 30px; }
 .pestana {
   font-family: inherit; font-weight: 500; font-size: .9rem;
@@ -205,7 +210,7 @@ h1, h2, h3 { font-family: 'Oswald', Impact, sans-serif; letter-spacing: .5px; li
 
 @keyframes aparecer { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
 
-
+/* ---------- 9. Nosotros ---------- */
 .nosotros { display: grid; grid-template-columns: 1fr 1.2fr; gap: 50px; align-items: center; }
 .nosotros-img img { border-radius: 20px; box-shadow: var(--sombra); max-width: 420px; margin-inline: auto; }
 .nosotros-texto h2 { font-size: clamp(2rem, 4vw, 2.8rem); color: var(--rojo); margin: 10px 0 14px; }
@@ -217,7 +222,7 @@ h1, h2, h3 { font-family: 'Oswald', Impact, sans-serif; letter-spacing: .5px; li
 .contadores strong { display: block; font-family: 'Oswald', sans-serif; font-size: 2.4rem; color: var(--rojo); }
 .contadores span { font-size: .8rem; color: #6b5f5b; }
 
-
+/* ---------- 10. Formulario de pedido ---------- */
 .pedido { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
 .pedido-texto h2 { font-size: clamp(2rem, 4vw, 2.8rem); margin-bottom: 12px; }
 
@@ -237,6 +242,7 @@ h1, h2, h3 { font-family: 'Oswald', Impact, sans-serif; letter-spacing: .5px; li
 .tarjeta h3 { color: var(--rojo); font-size: 1.4rem; margin-bottom: 8px; }
 .tarjeta a { font-weight: 600; font-size: 1.2rem; }
 
+/* ---------- 12. Pie ---------- */
 .footer { background: #1d1413; color: #cdbfb8; padding: 28px 0; font-size: .9rem; }
 .footer-in { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 .footer-logo { width: 54px; height: 54px; border-radius: 50%; }
@@ -244,7 +250,7 @@ h1, h2, h3 { font-family: 'Oswald', Impact, sans-serif; letter-spacing: .5px; li
 .footer-redes a { color: var(--blanco); font-weight: 500; transition: color .2s; }
 .footer-redes a:hover { color: var(--dorado); }
 
-
+/* ---------- 13. Botón flotante WhatsApp ---------- */
 .flotantes {
   position: fixed; right: 20px; bottom: 20px; z-index: 90;
   display: flex; flex-direction: column; align-items: flex-end; gap: 10px;
@@ -264,9 +270,11 @@ h1, h2, h3 { font-family: 'Oswald', Impact, sans-serif; letter-spacing: .5px; li
   100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
 }
 
+/* ---------- 14. Animación al hacer scroll ---------- */
 .reveal { opacity: 0; transform: translateY(30px); transition: opacity .7s, transform .7s; }
 .reveal.visible { opacity: 1; transform: none; }
 
+/* ---------- 15. Responsive (tablet y móvil) ---------- */
 @media (max-width: 900px) {
   .btn-menu { display: block; }
   .nav {
@@ -283,7 +291,9 @@ h1, h2, h3 { font-family: 'Oswald', Impact, sans-serif; letter-spacing: .5px; li
   .slide-texto p { margin-inline: auto; }
   .slide img { max-width: 280px; max-height: 240px; order: -1; }
 
-  .panel-carta, .nosotros, .pedido { grid-template-columns: 1fr; }
+  /* minmax(0,1fr): evita que una imagen o texto ancho ensanche la columna y la página en celular */
+  .panel-carta, .nosotros, .pedido { grid-template-columns: minmax(0, 1fr); }
+  .nosotros-img img { width: 100%; }
   .panel-carta img { max-height: 260px; }
   .contadores { justify-content: center; }
   .footer-in { justify-content: center; text-align: center; }
@@ -292,12 +302,13 @@ h1, h2, h3 { font-family: 'Oswald', Impact, sans-serif; letter-spacing: .5px; li
 @media (max-width: 520px) {
   .seccion { padding: 56px 0; }
   .flecha { width: 38px; height: 38px; }
-  .flotantes { right: 12px; bottom: 12px; gap: 8px; }
-  .flotante { padding: 9px 14px; font-size: .8rem; }
-  .flotante-wsp { padding: 11px 16px; font-size: .9rem; }
+  /* En celular los botones flotantes van en una fila pequeña para no tapar el contenido */
+  .flotantes { right: 10px; bottom: 10px; gap: 6px; flex-direction: row; align-items: center; }
+  .flotante { padding: 8px 12px; font-size: .75rem; }
+  .flotante-wsp { padding: 9px 14px; font-size: .8rem; }
 }
 
-
+/* Respeta a quien prefiere menos movimiento */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
   .reveal { opacity: 1; transform: none; }
